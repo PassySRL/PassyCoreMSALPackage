@@ -10,7 +10,7 @@ let package = Package(
                  targets: ["PassyCoreMSALDependencies"])
     ],
     dependencies: [
-        .package(url: "https://github.com/PassySRL/PassyCorePackage.git", exact: "1.0.38"),
+        .package(url: "https://github.com/PassySRL/PassyCorePackage.git", exact: "1.0.56"),
         .package(url: "https://github.com/AzureAD/microsoft-authentication-library-for-objc.git",
                  from: "1.0.0")
     ],
@@ -22,6 +22,6 @@ let package = Package(
                                .product(name: "MSAL",
                                         package: "microsoft-authentication-library-for-objc")]),
         .binaryTarget(name: "PassyCoreMSAL",
-                      url: "https://github.com/PassySRL/PassyCoreMSALPackage/releases/download/1.0.112/PassyCoreMSAL-1.0.112.xcframework.zip", checksum: "7f2d68489079a343c2088385d70ff8e7e156e1d86f769b50c5224b228952674b")
+                      url: "https://github.com/PassySRL/PassyCoreMSALPackage/releases/download/1.0.113/PassyCoreMSAL-1.0.113.xcframework.zip", checksum: "e7fe6f7ce19af3cb8600be236cbd504027566ad11378ce645fb9855e650b1bda")
     ]
 )
